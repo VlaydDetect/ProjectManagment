@@ -1,0 +1,435 @@
+{
+  "status": "MODEL_PLAN_NOT_ACTUAL",
+  "project": "CampusEvents",
+  "phase3_reference": "392h per UC + 25% general work = 490h",
+  "resources": {
+    "Frontend": 1,
+    "Backend": 1,
+    "QA_UX": 1
+  },
+  "tasks": [
+    {
+      "id": "P01",
+      "stage": "Подготовка",
+      "title": "Границы MVP, критерии приёмки",
+      "duration_hours": 12,
+      "resource_requirements": {
+        "QA_UX": 1
+      },
+      "predecessors": [],
+      "uc_trace": [
+        "UC-01",
+        "UC-12"
+      ],
+      "effort_person_hours": 12
+    },
+    {
+      "id": "P02",
+      "stage": "UX",
+      "title": "Сценарии, wireframes, кликабельный прототип",
+      "duration_hours": 16,
+      "resource_requirements": {
+        "QA_UX": 1
+      },
+      "predecessors": [
+        "P01"
+      ],
+      "uc_trace": [
+        "UC-02",
+        "UC-12"
+      ],
+      "effort_person_hours": 16
+    },
+    {
+      "id": "P03",
+      "stage": "Архитектура",
+      "title": "Выбор архитектуры, модель API и границы безопасности",
+      "duration_hours": 16,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P01"
+      ],
+      "uc_trace": [
+        "UC-01",
+        "UC-12"
+      ],
+      "effort_person_hours": 16
+    },
+    {
+      "id": "P04",
+      "stage": "Архитектура",
+      "title": "Репозиторий, CI, окружения и инфраструктурный скелет",
+      "duration_hours": 12,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P03"
+      ],
+      "uc_trace": [
+        "UC-01",
+        "UC-12"
+      ],
+      "effort_person_hours": 12
+    },
+    {
+      "id": "P05",
+      "stage": "UX",
+      "title": "UI-kit, responsive-шаблоны",
+      "duration_hours": 16,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P02"
+      ],
+      "uc_trace": [
+        "UC-01",
+        "UC-12"
+      ],
+      "effort_person_hours": 16
+    },
+    {
+      "id": "P06",
+      "stage": "Архитектура",
+      "title": "Схема БД, миграции, ограничения целостности",
+      "duration_hours": 20,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P03"
+      ],
+      "uc_trace": [
+        "UC-01",
+        "UC-12"
+      ],
+      "effort_person_hours": 20
+    },
+    {
+      "id": "P07",
+      "stage": "Авторизация",
+      "title": "Backend: вход, роли, сессии, контроль доступа",
+      "duration_hours": 22,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P04",
+        "P06"
+      ],
+      "uc_trace": [
+        "UC-01"
+      ],
+      "effort_person_hours": 22
+    },
+    {
+      "id": "P08",
+      "stage": "Авторизация",
+      "title": "Frontend: формы входа, состояния сессии",
+      "duration_hours": 14,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P05",
+        "P07"
+      ],
+      "uc_trace": [
+        "UC-01"
+      ],
+      "effort_person_hours": 14
+    },
+    {
+      "id": "P09",
+      "stage": "Каталог",
+      "title": "Backend: список событий и query-фильтры",
+      "duration_hours": 18,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P06"
+      ],
+      "uc_trace": [
+        "UC-02",
+        "UC-03",
+        "UC-04"
+      ],
+      "effort_person_hours": 18
+    },
+    {
+      "id": "P10",
+      "stage": "Каталог",
+      "title": "Frontend: каталог и карточки списка",
+      "duration_hours": 22,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P05",
+        "P09"
+      ],
+      "uc_trace": [
+        "UC-02"
+      ],
+      "effort_person_hours": 22
+    },
+    {
+      "id": "P11",
+      "stage": "Каталог",
+      "title": "Frontend: фильтры и детальная карточка события",
+      "duration_hours": 20,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P09",
+        "P10"
+      ],
+      "uc_trace": [
+        "UC-03",
+        "UC-04"
+      ],
+      "effort_person_hours": 20
+    },
+    {
+      "id": "P12",
+      "stage": "Регистрация",
+      "title": "Backend: атомарная запись и лимит мест",
+      "duration_hours": 36,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P07",
+        "P09"
+      ],
+      "uc_trace": [
+        "UC-05",
+        "UC-10"
+      ],
+      "effort_person_hours": 36
+    },
+    {
+      "id": "P13",
+      "stage": "Регистрация",
+      "title": "Frontend: кнопка записи и сообщения об отказах",
+      "duration_hours": 18,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P08",
+        "P11",
+        "P12"
+      ],
+      "uc_trace": [
+        "UC-05"
+      ],
+      "effort_person_hours": 18
+    },
+    {
+      "id": "P14",
+      "stage": "Регистрация",
+      "title": "Backend: отмена, повторные запросы и защита данных",
+      "duration_hours": 14,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P12"
+      ],
+      "uc_trace": [
+        "UC-06"
+      ],
+      "effort_person_hours": 14
+    },
+    {
+      "id": "P15",
+      "stage": "Регистрация",
+      "title": "Frontend: мои записи, отмена и статусы",
+      "duration_hours": 12,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P13",
+        "P14"
+      ],
+      "uc_trace": [
+        "UC-06",
+        "UC-07"
+      ],
+      "effort_person_hours": 12
+    },
+    {
+      "id": "P16",
+      "stage": "Организатор",
+      "title": "Backend: создание мероприятий, валидация полей",
+      "duration_hours": 18,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P06",
+        "P07"
+      ],
+      "uc_trace": [
+        "UC-08"
+      ],
+      "effort_person_hours": 18
+    },
+    {
+      "id": "P17",
+      "stage": "Организатор",
+      "title": "Frontend: форма создания мероприятия",
+      "duration_hours": 18,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P05",
+        "P16"
+      ],
+      "uc_trace": [
+        "UC-08"
+      ],
+      "effort_person_hours": 18
+    },
+    {
+      "id": "P18",
+      "stage": "Организатор",
+      "title": "Backend: редактирование, проверка владельца",
+      "duration_hours": 16,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P16"
+      ],
+      "uc_trace": [
+        "UC-09"
+      ],
+      "effort_person_hours": 16
+    },
+    {
+      "id": "P19",
+      "stage": "Организатор",
+      "title": "Frontend: редактирование и состояние формы",
+      "duration_hours": 14,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P17",
+        "P18"
+      ],
+      "uc_trace": [
+        "UC-09"
+      ],
+      "effort_person_hours": 14
+    },
+    {
+      "id": "P20",
+      "stage": "Организатор",
+      "title": "Backend: лимиты, закрытие записи, участники API",
+      "duration_hours": 16,
+      "resource_requirements": {
+        "Backend": 1
+      },
+      "predecessors": [
+        "P12",
+        "P18"
+      ],
+      "uc_trace": [
+        "UC-10",
+        "UC-11",
+        "UC-12"
+      ],
+      "effort_person_hours": 16
+    },
+    {
+      "id": "P21",
+      "stage": "Организатор",
+      "title": "Frontend: участники, лимит и закрытие",
+      "duration_hours": 16,
+      "resource_requirements": {
+        "Frontend": 1
+      },
+      "predecessors": [
+        "P19",
+        "P20"
+      ],
+      "uc_trace": [
+        "UC-10",
+        "UC-11",
+        "UC-12"
+      ],
+      "effort_person_hours": 16
+    },
+    {
+      "id": "P22",
+      "stage": "Проверка",
+      "title": "Интеграционное и E2E-тестирование",
+      "duration_hours": 24,
+      "resource_requirements": {
+        "Frontend": 1,
+        "QA_UX": 1
+      },
+      "predecessors": [
+        "P13",
+        "P15",
+        "P17",
+        "P19",
+        "P21"
+      ],
+      "uc_trace": [
+        "UC-01",
+        "UC-12"
+      ],
+      "effort_person_hours": 48
+    },
+    {
+      "id": "P23",
+      "stage": "Проверка",
+      "title": "Ошибки, доступ, конкурентность, нагрузочные пробы",
+      "duration_hours": 24,
+      "resource_requirements": {
+        "Backend": 1,
+        "QA_UX": 1
+      },
+      "predecessors": [
+        "P22",
+        "P14",
+        "P20"
+      ],
+      "uc_trace": [
+        "UC-01",
+        "UC-05",
+        "UC-10"
+      ],
+      "effort_person_hours": 48
+    },
+    {
+      "id": "P24",
+      "stage": "Релиз",
+      "title": "Развёртывание, регрессия, руководство, сдача MVP",
+      "duration_hours": 14,
+      "resource_requirements": {
+        "Backend": 1,
+        "QA_UX": 1
+      },
+      "predecessors": [
+        "P23"
+      ],
+      "uc_trace": [
+        "UC-01",
+        "UC-12"
+      ],
+      "effort_person_hours": 28
+    }
+  ]
+}

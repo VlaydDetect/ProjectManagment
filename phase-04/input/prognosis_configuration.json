@@ -1,0 +1,10 @@
+{
+  "rng_seed": 20261205,
+  "n_simulations": 50000,
+  "max_weeks": 500,
+  "phase5_academic_task_count": 16,
+  "history_status": "PLANNED_PROXY_ONLY",
+  "source": "phase-01..03/management/Журнал_задач_T01_T53.xlsx; фактические поля пусты",
+  "current_date": "2026-12-05",
+  "forecast_start_week": "2026-12-14"
+}

@@ -1,0 +1,100 @@
+{
+  "status": "ILLUSTRATIVE_NOT_VERIFIED_ACTUAL_HISTORY",
+  "history_kind": "PLANNED_PROXY_NOT_OBSERVED",
+  "history_weeks": [
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49"
+  ],
+  "historical_task_throughput_empirical_values": [
+    12,
+    3,
+    0,
+    0,
+    0,
+    0,
+    12,
+    16
+  ],
+  "historical_team_weekly_hours_empirical_values": [
+    24.0,
+    5.3,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    26.75,
+    53.0
+  ],
+  "num_academic_phase5_tasks": 16,
+  "threepoint_total_hours": {
+    "optimistic": 41.0,
+    "most_likely": 58.5,
+    "pessimistic": 87.5
+  },
+  "simulations": 50000,
+  "seed": 20261205,
+  "model_1_throughput": {
+    "mean_weeks": 4.157,
+    "p50_weeks": 4,
+    "p80_weeks": 6,
+    "p90_weeks": 8,
+    "std_weeks": 2.567
+  },
+  "model_2_hours_triangular": {
+    "mean_weeks": 6.22,
+    "p50_weeks": 6,
+    "p80_weeks": 9,
+    "p90_weeks": 11,
+    "std_weeks": 3.191
+  },
+  "sampled_phase5_hours_mean": 62.35,
+  "sensitivity_active_only": {
+    "model_1": {
+      "mean_weeks": 2.083,
+      "p50_weeks": 2,
+      "p80_weeks": 3,
+      "p90_weeks": 3,
+      "std_weeks": 0.798
+    },
+    "model_2": {
+      "mean_weeks": 3.09,
+      "p50_weeks": 3,
+      "p80_weeks": 4,
+      "p90_weeks": 4,
+      "std_weeks": 0.992
+    }
+  },
+  "sensitivity_alternative_seed": {
+    "model_1": {
+      "mean_weeks": 4.154,
+      "p50_weeks": 4,
+      "p80_weeks": 6,
+      "p90_weeks": 8,
+      "std_weeks": 2.573
+    },
+    "model_2": {
+      "mean_weeks": 6.182,
+      "p50_weeks": 6,
+      "p80_weeks": 9,
+      "p90_weeks": 10,
+      "std_weeks": 3.157
+    }
+  },
+  "forecast_start_monday": "2026-12-14",
+  "p80_projected_friday": {
+    "model_1": "2027-01-22",
+    "model_2": "2027-02-12"
+  },
+  "definitions": {
+    "P80": "Минимальное целое число недель, в которое укладывается не менее 80% симуляций",
+    "model_1": "Каждую неделю случайно выбираем число задач из дискретной истории с возвращением, пока не выполнено N работ.",
+    "model_2": "На каждой итерации суммируем 16 независимых triangular оценок трудозатрат; по неделям берём мощность в часах из дискретной истории, пока не покрыт объём работ.",
+    "no_actual": "Недельный план не является наблюдением; прогноз пока нельзя считать эмпирическим."
+  }
+}

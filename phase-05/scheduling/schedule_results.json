@@ -1,0 +1,214 @@
+{
+  "status": "HEURISTIC_FEASIBLE_NOT_PROVEN_OPTIMAL",
+  "project": "CampusEvents",
+  "seed": 20261205,
+  "random_trials": 1500,
+  "best_rule": "FREE",
+  "start_date": "2027-01-11",
+  "finish_datetime": "2027-02-26 13:00",
+  "project_calendar": "Mon–Fri 09–13, 14–18 (8h/day, 40h/week); holidays ignored; nonpreemptive 2h working slots",
+  "makespan_working_hours": 276,
+  "makespan_business_days": 35,
+  "makespan_40h_weeks": 6.9,
+  "lower_bound_working_hours": 226.0,
+  "unconstrained_critical_path_hours": 200,
+  "resource_workload_lower_bounds_hours": {
+    "Frontend": 174.0,
+    "Backend": 226.0,
+    "QA_UX": 90.0
+  },
+  "gap_to_simple_lower_bound_hours": 50.0,
+  "roles_capacity": {
+    "Frontend": 1,
+    "Backend": 1,
+    "QA_UX": 1
+  },
+  "implementation_total_person_hours": 490,
+  "heuristics_tested": [
+    "SLK",
+    "FREE",
+    "LST",
+    "LFT",
+    "LSTLFT",
+    "GRPW",
+    "LPT",
+    "MIS",
+    "GRD",
+    "GRWC",
+    "GCRWC",
+    "ROT"
+  ],
+  "random_best_hours": 276,
+  "random_mean_hours": 283.92,
+  "resource_hours": {
+    "Frontend": 174,
+    "Backend": 226,
+    "QA_UX": 90
+  },
+  "validation": {
+    "precedence_edges_checked": 42,
+    "slots_checked": 138,
+    "resource_capacities_respected": true,
+    "nonpreemption_respected": true,
+    "all_tasks_scheduled": true
+  },
+  "stage_milestones": [
+    {
+      "stage": "Подготовка",
+      "start": "2027-01-11 09:00",
+      "finish": "2027-01-12 13:00",
+      "workdays_span": 2,
+      "person_hours": 12
+    },
+    {
+      "stage": "UX",
+      "start": "2027-01-12 14:00",
+      "finish": "2027-01-18 13:00",
+      "workdays_span": 4,
+      "person_hours": 32
+    },
+    {
+      "stage": "Архитектура",
+      "start": "2027-01-12 14:00",
+      "finish": "2027-01-22 16:00",
+      "workdays_span": 9,
+      "person_hours": 48
+    },
+    {
+      "stage": "Авторизация",
+      "start": "2027-01-22 16:00",
+      "finish": "2027-02-01 11:00",
+      "workdays_span": 6,
+      "person_hours": 36
+    },
+    {
+      "stage": "Каталог",
+      "start": "2027-01-19 09:00",
+      "finish": "2027-01-28 13:00",
+      "workdays_span": 8,
+      "person_hours": 60
+    },
+    {
+      "stage": "Регистрация",
+      "start": "2027-01-27 14:00",
+      "finish": "2027-02-16 16:00",
+      "workdays_span": 15,
+      "person_hours": 80
+    },
+    {
+      "stage": "Организатор",
+      "start": "2027-02-03 09:00",
+      "finish": "2027-02-15 11:00",
+      "workdays_span": 9,
+      "person_hours": 98
+    },
+    {
+      "stage": "Проверка",
+      "start": "2027-02-16 16:00",
+      "finish": "2027-02-24 16:00",
+      "workdays_span": 6,
+      "person_hours": 96
+    },
+    {
+      "stage": "Релиз",
+      "start": "2027-02-24 16:00",
+      "finish": "2027-02-26 13:00",
+      "workdays_span": 2,
+      "person_hours": 28
+    }
+  ],
+  "comparison": [
+    {
+      "heuristic": "FREE",
+      "iterations": 1,
+      "duration_work_hours": 276,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.9
+    },
+    {
+      "heuristic": "GRD",
+      "iterations": 1,
+      "duration_work_hours": 276,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.9
+    },
+    {
+      "heuristic": "LPT",
+      "iterations": 1,
+      "duration_work_hours": 276,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.9
+    },
+    {
+      "heuristic": "RANDOM_BEST",
+      "iterations": 1500,
+      "duration_work_hours": 276,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.9
+    },
+    {
+      "heuristic": "SLK",
+      "iterations": 1,
+      "duration_work_hours": 276,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.9
+    },
+    {
+      "heuristic": "GCRWC",
+      "iterations": 1,
+      "duration_work_hours": 278,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.95
+    },
+    {
+      "heuristic": "GRPW",
+      "iterations": 1,
+      "duration_work_hours": 278,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.95
+    },
+    {
+      "heuristic": "MIS",
+      "iterations": 1,
+      "duration_work_hours": 278,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.95
+    },
+    {
+      "heuristic": "ROT",
+      "iterations": 1,
+      "duration_work_hours": 278,
+      "duration_workdays": 35,
+      "duration_workweeks": 6.95
+    },
+    {
+      "heuristic": "GRWC",
+      "iterations": 1,
+      "duration_work_hours": 282,
+      "duration_workdays": 36,
+      "duration_workweeks": 7.05
+    },
+    {
+      "heuristic": "LFT",
+      "iterations": 1,
+      "duration_work_hours": 292,
+      "duration_workdays": 37,
+      "duration_workweeks": 7.3
+    },
+    {
+      "heuristic": "LSTLFT",
+      "iterations": 1,
+      "duration_work_hours": 292,
+      "duration_workdays": 37,
+      "duration_workweeks": 7.3
+    },
+    {
+      "heuristic": "LST",
+      "iterations": 1,
+      "duration_work_hours": 294,
+      "duration_workdays": 37,
+      "duration_workweeks": 7.35
+    }
+  ],
+  "remark": "490 person-hours is a model from phase 3, not observed effort; best found among rules and random schedules, not certified global optimum."
+}

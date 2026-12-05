@@ -1,0 +1,14 @@
+﻿heuristic,iterations,duration_work_hours,duration_workdays,duration_workweeks
+FREE,1,276,35,6.9
+GRD,1,276,35,6.9
+LPT,1,276,35,6.9
+RANDOM_BEST,1500,276,35,6.9
+SLK,1,276,35,6.9
+GCRWC,1,278,35,6.95
+GRPW,1,278,35,6.95
+MIS,1,278,35,6.95
+ROT,1,278,35,6.95
+GRWC,1,282,36,7.05
+LFT,1,292,37,7.3
+LSTLFT,1,292,37,7.3
+LST,1,294,37,7.35
